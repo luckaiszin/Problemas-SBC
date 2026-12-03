@@ -1,0 +1,40 @@
+name: Julga soluções e atualiza mapeamento
+
+on:
+  pull_request:
+    paths:
+      - "[0-9][0-9][0-9][0-9]/**"
+      - "scripts/judge.py"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  judge:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.head_ref || github.ref_name }}
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Julga as soluções contra os testes
+        id: judge
+        run: python scripts/judge.py
+
+      - name: Commita a tabela atualizada
+        if: always()
+        run: |
+          if git diff --quiet -- mapeamento.md; then
+            echo "Nada para commitar."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898333+github-actions[bot]@users.noreply.github.com"
+          git add mapeamento.md
+          git commit -m "chore: atualiza status no mapeamento"
+          git push

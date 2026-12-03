@@ -136,5 +136,5 @@ Este documento organiza os **65 problemas** das edições **2022 (Regional)**, *
 | [ ] | 2025 Sub-Regional | **G** | Gerador universal | Álgebra linear, Eliminação Gaussiana em $GF(2)$ e convolução XOR | Avançado |
 | [ ] | 2025 Sub-Regional | **H** | Habilidades especiais | Transformada Rápida de Walsh-Hadamard (FWHT), inclusão-exclusão e bitmask | Avançado |
 | [ ] | 2025 Sub-Regional | **K** | Knockout, suíço e outros formatos | Combinatória, exponenciação rápida, aritmética modular e fatoração de potências de 2 | Intermediário |
-| [ ] | 2026 Primeira Fase | **F** | Flor | Equação funcional $f(f(n)) = 3n$ com $f$ crescente, padrão em base 3 | Intermediário |
+| [x] | 2026 Primeira Fase | **F** | Flor | Equação funcional $f(f(n)) = 3n$ com $f$ crescente, padrão em base 3 | Intermediário |
 | [ ] | 2026 Primeira Fase | **K** | Contingência | Princípio da casa dos pombos e pior caso: total − mín$(C_i - K_i)$ | Iniciante |
