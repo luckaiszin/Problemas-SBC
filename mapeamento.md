@@ -1,6 +1,6 @@
-# Mapeamento de Problemas ICPC / Maratona SBC (2022 – 2025)
+# Mapeamento de Problemas ICPC / Maratona SBC (2022 – 2026)
 
-Este documento organiza os **51 problemas** das edições **2022 (Regional)**, **2023 (Regional)**, **2024 (Regional)** e **2025 (Sub-Regional Brasil)** agrupados por tema principal, com tópicos específicos, nível sugerido e caixa de seleção para acompanhamento.
+Este documento organiza os **65 problemas** das edições **2022 (Regional)**, **2023 (Regional)**, **2024 (Regional)**, **2025 (Sub-Regional Brasil)** e **2026 (Maratona SBC – Primeira Fase)** agrupados por tema principal, com tópicos específicos, nível sugerido e caixa de seleção para acompanhamento.
 
 ---
 
@@ -8,15 +8,15 @@ Este documento organiza os **51 problemas** das edições **2022 (Regional)**, *
 
 | Tema Principal | Qtd. de Problemas | Iniciante | Intermediário | Avançado |
 | :--- | :---: | :---: | :---: | :---: |
-| **1. Ad-hoc e Simulação** | 6 | 4 | 2 | 0 |
-| **2. Grafos e Caminhos Mínimos** | 10 | 0 | 6 | 4 |
-| **3. Árvores** | 5 | 0 | 2 | 3 |
+| **1. Ad-hoc e Simulação** | 10 | 7 | 2 | 1 |
+| **2. Grafos e Caminhos Mínimos** | 14 | 0 | 8 | 6 |
+| **3. Árvores** | 6 | 0 | 2 | 4 |
 | **4. Geometria Computacional** | 6 | 1 | 2 | 3 |
-| **5. Programação Dinâmica e Gulosos** | 6 | 1 | 5 | 0 |
-| **6. Strings e Parsing** | 4 | 1 | 2 | 1 |
-| **7. Estruturas de Dados Avançadas** | 4 | 0 | 1 | 3 |
-| **8. Matemática, Combinatória e Álgebra** | 10 | 1 | 5 | 4 |
-| **Total Geral** | **51** | **8** | **25** | **18** |
+| **5. Programação Dinâmica e Gulosos** | 7 | 1 | 5 | 1 |
+| **6. Strings e Parsing** | 5 | 1 | 2 | 2 |
+| **7. Estruturas de Dados Avançadas** | 5 | 0 | 2 | 3 |
+| **8. Matemática, Combinatória e Álgebra** | 12 | 2 | 6 | 4 |
+| **Total Geral** | **65** | **12** | **29** | **24** |
 
 ---
 
@@ -30,6 +30,10 @@ Este documento organiza os **51 problemas** das edições **2022 (Regional)**, *
 | [ ] | 2025 Sub-Regional | **A** | Alimentação saudável | Matemática básica, máximos de preferências por turma e limitantes inferiores | Iniciante |
 | [ ] | 2025 Sub-Regional | **C** | Collatz polinomial | Simulação, manipulação de bits e operações com polinômios em $\mathbb{F}_2$ (XOR/shifts) | Intermediário |
 | [ ] | 2025 Sub-Regional | **J** | João João | Vetor de contagem e identificação de elementos ausentes em conjunto de tamanho 4 | Iniciante |
+| [ ] | 2026 Primeira Fase | **A** | Alta Frequência | Somas de prefixo e sinal do desbalanceamento acumulado por consulta | Iniciante |
+| [ ] | 2026 Primeira Fase | **C** | Câmbio | Aritmética básica e mínimo entre dois valores | Iniciante |
+| [ ] | 2026 Primeira Fase | **D** | Dragões em Harmonia | Simetrias da grade (rotações e reflexões, grupo diedral) e verificação de máscara | Iniciante |
+| [ ] | 2026 Primeira Fase | **L** | Labirinto | Construtivo (saída sem entrada), BFS com estado em bitmask de interruptores para validar | Avançado |
 
 ---
 
@@ -47,6 +51,10 @@ Este documento organiza os **51 problemas** das edições **2022 (Regional)**, *
 | [ ] | 2024 Regional | **D** | Diverse T-Shirts | Grafos bipartidos, emparelhamento máximo, Teorema de König e conjunto independente | Avançado |
 | [ ] | 2024 Regional | **H** | Heraclosures | DAG, álgebra linear, propagação de tempos com atualizações e soma $\pmod{10^9+7}$ | Avançado |
 | [ ] | 2025 Sub-Regional | **D** | Dominós | Ciclo e caminho euleriano, bitmask e subgrafos de dominó | Avançado |
+| [ ] | 2026 Primeira Fase | **E** | Edição de Rede | Transformação de grafos por movimento de extremidade de aresta, análise de componentes e casos de impossibilidade | Avançado |
+| [ ] | 2026 Primeira Fase | **I** | Porquinho-da-Índia | Grafo funcional de dependências, detecção de ciclos e varredura de eventos (máximo de sobreposição) | Intermediário |
+| [ ] | 2026 Primeira Fase | **J** | Linhas Telefônicas | Dijkstra com arestas para intervalos de custo afim, Segment Tree / Li Chao sobre o Dijkstra | Avançado |
+| [ ] | 2026 Primeira Fase | **M** | Micro-ondas | Dijkstra em grafo em camadas (estado = nº de links usados, $K \le 10$) | Intermediário |
 
 ---
 
@@ -59,6 +67,7 @@ Este documento organiza os **51 problemas** das edições **2022 (Regional)**, *
 | [ ] | 2023 Regional | **J** | Journey of the Robber | Caminhos mínimos em árvores, Centroid Decomposition ou Binary Lifting | Avançado |
 | [ ] | 2024 Regional | **G** | Grand Glory Race | Estruturas em árvores (HLD / Centroid / LCA) e Diagrama de Voronoi em árvores | Avançado |
 | [ ] | 2025 Sub-Regional | **E** | Expansão rodoviária | Reconstrução de árvore a partir do grafo de distâncias $\le 2$ (quadrado de árvore) | Intermediário |
+| [ ] | 2026 Primeira Fase | **N** | Chaves da Nlogônia | Construtivo em árvores: atribuição de conjuntos de chaves que caracterizam caminhos (≤ 2N chaves) | Avançado |
 
 ---
 
@@ -85,6 +94,7 @@ Este documento organiza os **51 problemas** das edições **2022 (Regional)**, *
 | [ ] | 2024 Regional | **F** | Finding Privacy | Construção, guloso e posicionamento com espaçamento mínimo e maximalidade | Intermediário |
 | [ ] | 2024 Regional | **K** | Kool Strings | Guloso, programação dinâmica e modificação mínima em bits para evitar repetições | Iniciante |
 | [ ] | 2025 Sub-Regional | **M** | Muralhas reforçadas | Busca binária na resposta, guloso e verificação em subintervalo deslizante | Intermediário |
+| [ ] | 2026 Primeira Fase | **B** | Sequências | PD com compressão de coordenadas em intervalos e contagem com binomiais $\pmod{10^9+7}$ | Avançado |
 
 ---
 
@@ -96,6 +106,7 @@ Este documento organiza os **51 problemas** das edições **2022 (Regional)**, *
 | [ ] | 2023 Regional | **D** | Deciphering WordWhiz | Simulação, força bruta e filtragem de dicionário contra padrões estilo Wordle | Iniciante |
 | [ ] | 2023 Regional | **L** | Latam++ | Estruturas de dados, pilha, parsing de expressões e balanceamento de parênteses | Intermediário |
 | [ ] | 2025 Sub-Regional | **L** | LLMs | Busca de N-gramas, produto escalar de vetores 2D e simulação com desempate | Intermediário |
+| [ ] | 2026 Primeira Fase | **G** | Genes | Aho-Corasick, consultas offline por intervalo e Segment Tree para o gene de menor índice | Avançado |
 
 ---
 
@@ -107,6 +118,7 @@ Este documento organiza os **51 problemas** das edições **2022 (Regional)**, *
 | [ ] | 2023 Regional | **A** | Analyzing Contracts | Convex Hull Trick (CHT) dinâmico / Li Chao Tree para maximização linear | Avançado |
 | [ ] | 2023 Regional | **C** | Candy Rush | Hashing aleatório (Random Hashing), prefixos e contagem de frequências iguais | Intermediário |
 | [ ] | 2024 Regional | **C** | Cindy's Christmas Challenge | Programação dinâmica, Segment Tree e distância de edição restrita em janelas | Avançado |
+| [ ] | 2026 Primeira Fase | **H** | Semáforos | Vetor de diferenças, XOR em intervalos como arestas $L \to R+1$ e DSU com paridade por componente | Intermediário |
 
 ---
 
@@ -124,3 +136,5 @@ Este documento organiza os **51 problemas** das edições **2022 (Regional)**, *
 | [ ] | 2025 Sub-Regional | **G** | Gerador universal | Álgebra linear, Eliminação Gaussiana em $GF(2)$ e convolução XOR | Avançado |
 | [ ] | 2025 Sub-Regional | **H** | Habilidades especiais | Transformada Rápida de Walsh-Hadamard (FWHT), inclusão-exclusão e bitmask | Avançado |
 | [ ] | 2025 Sub-Regional | **K** | Knockout, suíço e outros formatos | Combinatória, exponenciação rápida, aritmética modular e fatoração de potências de 2 | Intermediário |
+| [ ] | 2026 Primeira Fase | **F** | Flor | Equação funcional $f(f(n)) = 3n$ com $f$ crescente, padrão em base 3 | Intermediário |
+| [ ] | 2026 Primeira Fase | **K** | Contingência | Princípio da casa dos pombos e pior caso: total − mín$(C_i - K_i)$ | Iniciante |
